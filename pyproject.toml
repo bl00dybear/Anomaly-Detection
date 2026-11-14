@@ -9,6 +9,7 @@ dependencies = [
     "pyod>=3.6.6",
     "scikit-learn>=1.9.1",
     "tensorflow>=2.22.0rc0",
+    "torch>=2.15.0",
 ]
 
 [project.scripts]
